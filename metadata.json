@@ -1,0 +1,6 @@
+{
+  "name": "息境",
+  "description": "多平台架构的阶梯式深呼吸挑战与正念节奏引导应用，配有动态流体视觉、合成颂钵音景与触觉反馈。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
